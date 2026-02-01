@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Courier New", Courier, monospace;
+}
+.password-container {
+  background-color: pink;
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 8px 10px 4px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+.input-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px;
+  border: dashed 4px #b9647d;
+  border-radius: 10px;
+}
+.btnGenerator {
+  cursor: pointer;
+  padding: 5px 10px;
+  background-color: #8981ce;
+}
+.btnGenerator:hover {
+  background-color: #6e61b8;
+  transform: translateY(-2px);
+}
+.input {
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  background-color: transparent;
+  outline: none;
+  padding: 10px;
+  border: none;
+  letter-spacing: 4px;
+}
+.copy-btn {
+  cursor: pointer;
+  padding: 10px 20px;
+}
+.copy-btn:hover {
+  transform: translateY(-2px);
+}
